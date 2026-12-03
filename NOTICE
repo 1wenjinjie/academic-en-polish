@@ -1,0 +1,45 @@
+Upstream Open-Source Attribution Notice
+=======================================
+
+`academic-en-polish` synthesizes, deduplicates, and reconciles writing rules,
+taxonomies, and verification concepts from the following MIT-licensed projects:
+
+1. blader/humanizer (v4.0.0)
+   https://github.com/blader/humanizer
+   Copyright (c) 2025 Siqi Chen — MIT License
+   (General AI-tell structural catalog derived from Wikipedia "Signs of AI writing")
+
+2. AIScientists-Dev/academic-humanizer
+   https://github.com/AIScientists-Dev/academic-humanizer
+   Copyright (c) 2026 AIScientists-Dev — MIT License
+   (Academic AI tells, claim-evidence discipline, and NSF/NIH proposal mode)
+
+3. taehyeonglim/academic-humanizer
+   https://github.com/taehyeonglim/academic-humanizer
+   Copyright (c) 2026 Taehyeong Lim — MIT License
+   (Academic register-protection overrides, Do-NOT invariant list, range en-dash
+   exception, audit-pass guard, change-rate thresholds, and 6-point A–D gate)
+
+4. LinYeeGiong/academic-deai
+   https://github.com/LinYeeGiong/academic-deai
+   Copyright (c) 2026 LinYeeGiong — MIT License
+   (English academic pattern catalog, defensive hedging preservation rules,
+   automated scanner and invariant diffcheck architecture)
+
+5. Worigin0314/academic-defensive-writing-auditor
+   https://github.com/Worigin0314/academic-defensive-writing-auditor
+   Copyright (c) 2026 Worigin0314 — MIT License
+   (D1–D14 defensive writing taxonomy, 5-question Scientific Caveat vs. Defensive
+   Wording Test, severity tiers, and 0–10 defensive scoring scale)
+
+6. Kiterlin/anti-defensive-writing
+   https://github.com/Kiterlin/anti-defensive-writing
+   Copyright (c) 2026 Kiterlin — MIT License
+   (Claim-forward posture, positive scope delimitation, and integrity-safe
+   handling of unfavorable results)
+
+7. Adkid-Zephyr/anti-defensive-writing-Skill
+   https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill
+   Copyright (c) 2026 Adkid-Zephyr — MIT License
+   (Press-conference narrative posture, anti-work-log rules, and pre-submission
+   self-undermining checklist)
